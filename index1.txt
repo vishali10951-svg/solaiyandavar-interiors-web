@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solaiyandavar Interiors</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <nav class="navbar">
+    <a href="#home" class="logo">Solaiyandavar <span>Interiors</span></a>
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home" data-en="Home" data-ta="முகப்பு">Home</a>
+      <a href="#about" data-en="About" data-ta="எங்களைப் பற்றி">About</a>
+      <a href="#furniture" data-en="Furniture" data-ta="மரச்சாமான்கள்">Furniture</a>
+      <a href="#woods" data-en="Woods" data-ta="மர வகைகள்">Woods</a>
+      <a href="#gallery" data-en="Gallery" data-ta="புகைப்படங்கள்">Gallery</a>
+      <a href="#contact" data-en="Contact" data-ta="தொடர்பு">Contact</a>
+    </div>
+
+    <button id="languageBtn" class="language-btn">தமிழ்</button>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="small-title"
+       data-en="WELCOME TO SOLAIYANDAVAR INTERIORS"
+       data-ta="சோலையாண்டவர் இன்டீரியர்ஸுக்கு வரவேற்கிறோம்">
+       WELCOME TO SOLAIYANDAVAR INTERIORS
+    </p>
+
+    <h1>
+      <span data-en="Beautiful Furniture"
+            data-ta="அழகான மரச்சாமான்கள்">Beautiful Furniture</span>
+      <br>
+      <span data-en="Beautiful Living"
+            data-ta="அழகான வாழ்க்கை">Beautiful Living</span>
+    </h1>
+
+    <p data-en="Quality wooden furniture made with care and craftsmanship."
+       data-ta="தரமான மரச்சாமான்கள் திறமையுடனும் கவனத்துடனும் தயாரிக்கப்படுகின்றன.">
+       Quality wooden furniture made with care and craftsmanship.
+    </p>
+
+    <a href="#furniture" class="main-btn"
+       data-en="Explore Furniture"
+       data-ta="மரச்சாமான்களைப் பாருங்கள்">Explore Furniture</a>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="section-heading">
+    <p>OUR STORY</p>
+    <h2 data-en="About Our Shop" data-ta="எங்கள் கடையைப் பற்றி">
+      About Our Shop
+    </h2>
+  </div>
+
+  <div class="about-box">
+    <div>
+      <h3 data-en="Solaiyandavar Interiors"
+          data-ta="சோலையாண்டவர் இன்டீரியர்ஸ்">
+        Solaiyandavar Interiors
+      </h3>
+
+      <p data-en="We provide beautiful and quality wooden furniture for your home. Our furniture is made with care using handmade craftsmanship and machinery work."
+         data-ta="உங்கள் வீட்டிற்குத் தேவையான அழகான மற்றும் தரமான மரச்சாமான்களை நாங்கள் வழங்குகிறோம். கைவினைத் திறன் மற்றும் இயந்திர வேலைகள் மூலம் எங்கள் மரச்சாமான்கள் தயாரிக்கப்படுகின்றன.">
+        We provide beautiful and quality wooden furniture for your home.
+        Our furniture is made with care using handmade craftsmanship and machinery work.
+      </p>
+
+      <p data-en="We focus on quality, customer satisfaction and beautiful designs."
+         data-ta="தரம், வாடிக்கையாளர் திருப்தி மற்றும் அழகான வடிவமைப்புகளுக்கு முக்கியத்துவம் அளிக்கிறோம்.">
+        We focus on quality, customer satisfaction and beautiful designs.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section furniture-section" id="furniture">
+  <div class="section-heading">
+    <p>OUR COLLECTION</p>
+    <h2 data-en="Our Furniture" data-ta="எங்கள் மரச்சாமான்கள்">
+      Our Furniture
+    </h2>
+  </div>
+
+  <div class="furniture-grid">
+
+    <div class="furniture-card">
+      <div class="furniture-icon">🛋️</div>
+      <h3 data-en="Sofa Sets" data-ta="சோபா செட்கள்">Sofa Sets</h3>
+      <p data-en="Comfortable and stylish sofa designs."
+         data-ta="வசதியான மற்றும் அழகான சோபா வடிவமைப்புகள்.">
+         Comfortable and stylish sofa designs.
+      </p>
+    </div>
+
+    <div class="furniture-card">
+      <div class="furniture-icon">🛏️</div>
+      <h3 data-en="Wooden Beds" data-ta="மரக் கட்டில்கள்">Wooden Beds</h3>
+      <p data-en="Strong and beautiful wooden beds."
+         data-ta="உறுதியான மற்றும் அழகான மரக் கட்டில்கள்.">
+         Strong and beautiful wooden beds.
+      </p>
+    </div>
+
+    <div class="furniture-card">
+      <div class="furniture-icon">🪑</div>
+      <h3 data-en="Chairs" data-ta="நாற்காலிகள்">Chairs</h3>
+      <p data-en="Traditional and modern wooden chairs."
+         data-ta="பாரம்பரிய மற்றும் நவீன மர நாற்காலிகள்.">
+         Traditional and modern wooden chairs.
+      </p>
+    </div>
+
+    <div class="furniture-card">
+      <div class="furniture-icon">🍽️</div>
+      <h3 data-en="Dining Tables" data-ta="சாப்பாட்டு மேசைகள்">Dining Tables</h3>
+      <p data-en="Beautiful dining tables for your family."
+         data-ta="உங்கள் குடும்பத்திற்கான அழகான சாப்பாட்டு மேசைகள்.">
+         Beautiful dining tables for your family.
+      </p>
+    </div>
+
+    <div class="furniture-card">
+      <div class="furniture-icon">🚪</div>
+      <h3 data-en="Wooden Doors" data-ta="மரக் கதவுகள்">Wooden Doors</h3>
+      <p data-en="Quality wooden doors with elegant designs."
+         data-ta="அழகான வடிவமைப்புகளுடன் தரமான மரக் கதவுகள்.">
+         Quality wooden doors with elegant designs.
+      </p>
+    </div>
+
+    <div class="furniture-card">
+      <div class="furniture-icon">🗄️</div>
+      <h3 data-en="Wardrobes" data-ta="அலமாரிகள்">Wardrobes</h3>
+      <p data-en="Useful and stylish storage furniture."
+         data-ta="பயனுள்ள மற்றும் அழகான சேமிப்பு அலமாரிகள்.">
+         Useful and stylish storage furniture.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section" id="woods">
+  <div class="section-heading">
+    <p>WOOD COLLECTION</p>
+    <h2 data-en="Available Wood Varieties"
+        data-ta="கிடைக்கும் மர வகைகள்">
+        Available Wood Varieties
+    </h2>
+  </div>
+
+  <div class="wood-grid">
+    <div class="wood-card">
+      <h3 data-en="Teak Wood" data-ta="தேக்கு மரம்">Teak Wood</h3>
+      <p data-en="Known for its strength and durability."
+         data-ta="உறுதி மற்றும் நீடித்த தன்மைக்கு பெயர் பெற்றது.">
+         Known for its strength and durability.
+      </p>
+    </div>
+
+    <div class="wood-card">
+      <h3 data-en="Neem Wood" data-ta="வேப்ப மரம்">Neem Wood</h3>
+      <p data-en="A traditional wood used for furniture."
+         data-ta="மரச்சாமான்கள் தயாரிக்கப் பயன்படும் பாரம்பரிய மரம்.">
+         A traditional wood used for furniture.
+      </p>
+    </div>
+
+    <div class="wood-card">
+      <h3 data-en="Rosewood" data-ta="ஈட்டி மரம்">Rosewood</h3>
+      <p data-en="A beautiful wood with rich natural patterns."
+         data-ta="அழகான இயற்கை வடிவங்களைக் கொண்ட மரம்.">
+         A beautiful wood with rich natural patterns.
+      </p>
+    </div>
+
+    <div class="wood-card">
+      <h3 data-en="Mahogany" data-ta="மகோகனி மரம்">Mahogany</h3>
+      <p data-en="Used for elegant furniture designs."
+         data-ta="அழகிய மரச்சாமான்கள் தயாரிக்கப் பயன்படும் மரம்.">
+         Used for elegant furniture designs.
+      </p>
+    </div>
+  </div>
+
+  <p class="wood-note"
+     data-en="Please contact us to confirm the availability of each wood variety."
+     data-ta="ஒவ்வொரு மர வகையின் இருப்பையும் உறுதிப்படுத்த எங்களைத் தொடர்பு கொள்ளவும்.">
+     Please contact us to confirm the availability of each wood variety.
+  </p>
+</section>
+
+<section class="section gallery-section" id="gallery">
+  <div class="section-heading">
+    <p>OUR WORK</p>
+    <h2 data-en="Furniture Gallery" data-ta="மரச்சாமான்கள் புகைப்படங்கள்">
+      Furniture Gallery
+    </h2>
+    <p data-en="Take a look at our collection."
+       data-ta="எங்கள் தயாரிப்புகளைப் பாருங்கள்.">
+       Take a look at our collection.
+    </p>
+  </div>
+
+  <div class="gallery-grid" id="galleryGrid"></div>
+</section>
+
+<section class="special-section">
+  <div class="section-heading">
+    <p>WHY CHOOSE US?</p>
+    <h2 data-en="Our Speciality" data-ta="எங்கள் சிறப்பம்சங்கள்">
+      Our Speciality
+    </h2>
+  </div>
+
+  <div class="special-grid">
+    <div class="special-card">
+      <span>🪵</span>
+      <h3 data-en="Quality Wood" data-ta="தரமான மரம்">Quality Wood</h3>
+      <p data-en="Furniture made with care."
+         data-ta="கவனத்துடன் தயாரிக்கப்படும் மரச்சாமான்கள்.">
+         Furniture made with care.
+      </p>
+    </div>
+
+    <div class="special-card">
+      <span>🛠️</span>
+      <h3 data-en="Handmade Work" data-ta="கைவினை வேலை">Handmade Work</h3>
+      <p data-en="Traditional craftsmanship."
+         data-ta="பாரம்பரிய கைவினைத் திறன்.">
+         Traditional craftsmanship.
+      </p>
+    </div>
+
+    <div class="special-card">
+      <span>⚙️</span>
+      <h3 data-en="Machine Work" data-ta="இயந்திர வேலை">Machine Work</h3>
+      <p data-en="Machinery work is also available."
+         data-ta="இயந்திர வேலைகளும் செய்து தரப்படும்.">
+         Machinery work is also available.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section contact-section" id="contact">
+  <div class="section-heading">
+    <p>GET IN TOUCH</p>
+    <h2 data-en="Contact Us" data-ta="எங்களைத் தொடர்பு கொள்ளுங்கள்">
+      Contact Us
+    </h2>
+  </div>
+
+  <div class="contact-box">
+    <div class="contact-item">
+      <span>📍</span>
+      <div>
+        <h3 data-en="Our Address" data-ta="எங்கள் முகவரி">Our Address</h3>
+        <p data-en="Muthuveerappa Chettiyar Street, Pallathur"
+           data-ta="முத்துவீரப்ப செட்டியார் தெரு, பள்ளத்தூர்">
+           Muthuveerappa Chettiyar Street, Pallathur
+        </p>
+      </div>
+    </div>
+
+    <div class="contact-item">
+      <span>👤</span>
+      <div>
+        <h3 data-en="Proprietor" data-ta="உரிமையாளர்">Proprietor</h3>
+        <p>C. Kannan Achari, Pallathur</p>
+      </div>
+    </div>
+
+    <div class="contact-item">
+      <span>📞</span>
+      <div>
+        <h3 data-en="Phone Numbers" data-ta="தொலைபேசி எண்கள்">Phone Numbers</h3>
+        <p><a href="tel:7094755896">7094755896</a></p>
+        <p><a href="tel:9095910252">9095910252</a></p>
+        <p><a href="tel:7305206173">7305206173</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <h2>Solaiyandavar Interiors</h2>
+  <p data-en="Beautiful Furniture • Beautiful Living"
+     data-ta="அழகான மரச்சாமான்கள் • அழகான வாழ்க்கை">
+     Beautiful Furniture • Beautiful Living
+  </p>
+  <p>© <span id="year"></span> Solaiyandavar Interiors</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
